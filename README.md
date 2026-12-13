@@ -1,8 +1,24 @@
-# box4one.ru redirect
+# BOX4ONE — box4one.ru
 
-Старый домен **box4one.ru** перенаправляет на актуальный сайт
-**https://rv3dqq.github.io/**.
+Landing page for **BOX4ONE**, a self-hosted web app and Telegram bot for yt-dlp.
 
-Репозиторий нужен только для того, чтобы у домена был отдельный GitHub Pages
-сайт: один репозиторий GitHub Pages не может одновременно обслуживать
-`username.github.io` и кастомный домен.
+- Live: **https://box4one.ru/**
+- App: **https://v2.box4one.ru/**
+- Source: **https://github.com/rv3dqq/box4one**
+
+![BOX4ONE](preview.jpg)
+
+## Files
+
+```
+index.html      # landing page
+style.css       # styles and the interface mock
+icon-512.png    # BOX4ONE app icon / favicon
+preview.jpg     # README preview
+CNAME           # box4one.ru — do not remove
+.nojekyll       # disable Jekyll
+```
+
+## Publishing
+
+Any push to `main` is published by GitHub Pages at **https://box4one.ru/**.

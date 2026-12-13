@@ -1,22 +1,129 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0; url=https://rv3dqq.github.io/">
-  <link rel="canonical" href="https://rv3dqq.github.io/">
-  <title>Переход на rv3dqq.github.io</title>
-  <script>location.replace('https://rv3dqq.github.io/' + location.hash);</script>
-  <style>
-    :root { color-scheme: dark; }
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center;
-           background: #0a0d12; color: #e8e4da;
-           font: 16px/1.6 "Helvetica Neue", Helvetica, Arial, sans-serif; }
-    a { color: #2f5cff; }
-    p { padding: 0 24px; text-align: center; }
-  </style>
+  <meta name="description" content="BOX4ONE — a self-hosted web app and Telegram bot for yt-dlp. Video, audio, playlists and a shared queue on your own server.">
+  <meta name="theme-color" content="#09090b">
+  <title>BOX4ONE — self-hosted media downloader</title>
+  <link rel="icon" href="icon-512.png" type="image/png">
+  <link rel="apple-touch-icon" href="icon-512.png">
+  <link rel="stylesheet" href="style.css?v=box4one-20261213">
 </head>
 <body>
-  <p>Перенаправление на <a href="https://rv3dqq.github.io/">rv3dqq.github.io</a>…</p>
+  <div class="bg" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="BOX4ONE home">
+      <img src="icon-512.png" alt="" width="34" height="34">
+      <span>BOX4ONE</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#install">Install</a>
+      <a href="https://github.com/rv3dqq/box4one" target="_blank" rel="noopener">GitHub</a>
+      <a class="nav-cta" href="https://v2.box4one.ru/" target="_blank" rel="noopener">Open app <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Self-hosted media downloader</p>
+        <h1>Your media.<br>Your server.<br><em>One box.</em></h1>
+        <p class="lead">BOX4ONE is a web app and Telegram bot for yt-dlp. Grab video in 480p, 720p or 1080p, pull audio as MP3, queue playlists and keep everything on infrastructure you control.</p>
+        <div class="actions">
+          <a class="button primary" href="https://v2.box4one.ru/" target="_blank" rel="noopener">Open BOX4ONE <span aria-hidden="true">↗</span></a>
+          <a class="button ghost" href="https://github.com/rv3dqq/box4one" target="_blank" rel="noopener">View on GitHub</a>
+        </div>
+        <dl class="facts">
+          <div><dt>Stack</dt><dd>yt-dlp · FFmpeg · Docker</dd></div>
+          <div><dt>Interfaces</dt><dd>Web · Telegram</dd></div>
+          <div><dt>Hosting</dt><dd>Your own server</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-art" aria-label="BOX4ONE interface preview">
+        <div class="glow" aria-hidden="true"></div>
+        <div class="window">
+          <div class="window-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="address">v2.box4one.ru</span>
+            <span class="lock" aria-hidden="true">●</span>
+          </div>
+          <div class="window-body">
+            <div class="window-head">
+              <span class="mini-logo" aria-hidden="true">4</span>
+              <div>
+                <strong>New download</strong>
+                <small>Paste a link, choose a format.</small>
+              </div>
+              <span class="pill">QUEUE · 3</span>
+            </div>
+            <div class="field"><span>https://www.youtube.com/watch?v=…</span><b>Paste</b></div>
+            <div class="formats" aria-hidden="true">
+              <span>480p</span><span>720p</span><span class="active">1080p</span><span>MP3</span>
+            </div>
+            <div class="download-row">
+              <span class="bar" aria-hidden="true"><i style="width:68%"></i></span>
+              <b>68%</b><span class="muted">02:14 left</span>
+            </div>
+            <ul class="jobs">
+              <li><span class="job-ico done" aria-hidden="true">✓</span><div><strong>Podcast — episode 42</strong><small>MP3 · 84 MB</small></div><span class="state">Ready</span></li>
+              <li><span class="job-ico run" aria-hidden="true">↓</span><div><strong>Lecture 12 — 1080p</strong><small>MP4 · 1.2 GB</small></div><span class="state run">Downloading</span></li>
+              <li><span class="job-ico queue" aria-hidden="true">…</span><div><strong>Playlist — 12 items</strong><small>MP4 · queued</small></div><span class="state">Queued</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="telegram-card">
+          <span class="tg-icon" aria-hidden="true">✈</span>
+          <div><strong>Telegram bot</strong><small>Same queue, same limits.</small></div>
+          <span class="online">online</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <header>
+        <span>What's inside</span>
+        <h2>Everything around the download.</h2>
+      </header>
+      <div class="grid">
+        <article><span class="num">01</span><h3>Web + Telegram</h3><p>One shared queue for the browser and the bot. Start it anywhere, watch it everywhere.</p></article>
+        <article><span class="num">02</span><h3>Video and audio</h3><p>480p, 720p and 1080p video, or MP3 audio. Pick the quality for every job.</p></article>
+        <article><span class="num">03</span><h3>Playlists</h3><p>Queue whole playlists with configurable limits for video and audio.</p></article>
+        <article><span class="num">04</span><h3>Shared queue</h3><p>Per-user quotas keep one heavy job from crowding out everyone else.</p></article>
+        <article><span class="num">05</span><h3>Streaming ZIP</h3><p>Pack finished files into a ZIP on the fly, without waiting for a temp archive.</p></article>
+        <article><span class="num">06</span><h3>Self-hosted</h3><p>Docker Compose, one .env, automatic cleanup and a single maintenance script.</p></article>
+      </div>
+    </section>
+
+    <section class="install" id="install">
+      <div>
+        <p class="eyebrow"><span></span> One command</p>
+        <h2>Put it on your server.</h2>
+        <p class="lead">Ubuntu 24.04, root access and a domain. The installer provisions Docker, the app and the queue; set limits in <code>.env</code>.</p>
+        <a class="button ghost" href="https://github.com/rv3dqq/box4one#readme" target="_blank" rel="noopener">Read the docs <span aria-hidden="true">↗</span></a>
+      </div>
+      <pre><code><span class="c"># on a fresh Ubuntu server</span>
+curl -fsSL https://raw.githubusercontent.com/rv3dqq/box4one/main/bootstrap.sh \
+  -o /tmp/box4one.sh
+sudo bash /tmp/box4one.sh install video.example.com</code></pre>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#top">
+      <img src="icon-512.png" alt="" width="26" height="26">
+      <span>BOX4ONE</span>
+    </a>
+    <p>Self-hosted yt-dlp, built to stay on your side of the internet.</p>
+    <nav aria-label="Footer">
+      <a href="https://v2.box4one.ru/" target="_blank" rel="noopener">App</a>
+      <a href="https://github.com/rv3dqq/box4one" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://rv3dqq.github.io/" target="_blank" rel="noopener">About the author</a>
+    </nav>
+    <span>© 2026 Michael Naumenko</span>
+  </footer>
 </body>
 </html>
